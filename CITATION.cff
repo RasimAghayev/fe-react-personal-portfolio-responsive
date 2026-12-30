@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "fe-react-personal-portfolio-responsive"
+abstract: "Personal portfolio: Create React App with React Bootstrap, react-multi-carousel, Mailchimp subscribe; Express + Nodemailer backend for contact form"
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/fe-react-personal-portfolio-responsive"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
